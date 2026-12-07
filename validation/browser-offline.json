@@ -1,0 +1,13 @@
+{
+  "url": "demo/index.html (local file, offline)",
+  "checks": {
+    "initial_notes": 51,
+    "audio_playback": true,
+    "edited_json_midi_roundtrip_notes": 51,
+    "invalid_pitch_blocked": true,
+    "weak_failure_restorable": true,
+    "absent_filtered": true,
+    "mobile_no_horizontal_overflow": true
+  },
+  "page_errors": []
+}

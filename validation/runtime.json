@@ -1,0 +1,24 @@
+{
+  "python": "3.11.15",
+  "isolated_venv": true,
+  "package_installed": true,
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "torch": "2.11.0+cu128",
+  "model_cache": "Previously downloaded official weights reused; no full cold-cache download test.",
+  "unit_tests": 4,
+  "inference_seconds": 46.174,
+  "session": {
+    "input": "mixture.wav",
+    "duration": 10.0,
+    "mode": "filter",
+    "raw_notes": 51,
+    "selected_notes": 51,
+    "rejected_windows": 0,
+    "policy_sha256": "40322d132e1c458c636ed9fa6404ecbe01bd50db4e1543cd2a739727788f5a00"
+  },
+  "bundled_raw_count": 51,
+  "recomputed_raw_count": 51,
+  "corrected_midi_notes": 51,
+  "sample_audio_hashes_checked": 9
+}
