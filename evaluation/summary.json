@@ -1,0 +1,39 @@
+{
+  "test": {
+    "positive_clips": 40,
+    "absent_clips": 16,
+    "retained_positive_clips": 39,
+    "rejected_absent_clips": 16,
+    "positive_recall": 0.975,
+    "absent_rejection_rate": 1.0,
+    "false_notes_before": 618,
+    "false_notes_after": 0,
+    "false_note_reduction": 1.0,
+    "positive_f1_before": 0.5261201072326541,
+    "positive_f1_after": 0.5199725662490475,
+    "rejected_ids": [
+      "tes01_absent_vocal",
+      "tes01_absent_music",
+      "tes02_absent_vocal",
+      "tes02_absent_music",
+      "tes03_weak",
+      "tes03_absent_vocal",
+      "tes03_absent_music",
+      "tes04_absent_vocal",
+      "tes04_absent_music",
+      "tes05_absent_vocal",
+      "tes05_absent_music",
+      "tes06_absent_vocal",
+      "tes06_absent_music",
+      "tes07_absent_vocal",
+      "tes07_absent_music",
+      "tes08_absent_vocal",
+      "tes08_absent_music"
+    ]
+  },
+  "new_test_acceptance_passed": true,
+  "default_mode": "filter",
+  "policy_sha256": "40322d132e1c458c636ed9fa6404ecbe01bd50db4e1543cd2a739727788f5a00",
+  "test_group_count": 8,
+  "note": "No threshold changed after test evaluation; old 20 cases are regression, not fresh test."
+}

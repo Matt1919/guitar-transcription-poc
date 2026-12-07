@@ -1,0 +1,16 @@
+Bundled sample audio and derived MIDI / JSON outputs are licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+GuitarSet — Qingyang Xi, Rachel M. Bittner, Johan Pauwels, Xuzhou Ye, Juan P. Bello.
+https://zenodo.org/records/3371780
+BabySlakh / Slakh2100 — Ethan Manilow, Gordon Wichern, Prem Seetharaman, Jonathan Le Roux.
+https://zenodo.org/records/4603870
+VocalSet — Julia Wilkins, Prem Seetharaman, Alison Wahl, Bryan Pardo.
+https://zenodo.org/records/1442513
+
+Adaptation: Andy Wang, Guitar Transcription PoC (2026).
+Changes: cropping, mono/resampling, RMS matching, weak-guitar attenuation,
+mixture normalization, model-based stem extraction, residual subtraction,
+note estimation, filtering and MIDI conversion. No endorsement implied.
+See ../../ATTRIBUTION.md and manifest.json for exact files and excerpts.

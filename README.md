@@ -6,6 +6,8 @@
 
 Built by **Andy Wang**, an electrical engineering student at UNSW Sydney exploring applied audio AI. The longer-term goal is a single-guitar arrangement that beginners can actually play.
 
+![Actual running sample-review interface](docs/demo-screenshot.png)
+
 ## Try it without installing AI models
 
 Open the [live demo](https://matt1919.github.io/guitar-transcription-poc/). Choose a sample, compare the mixture / extracted guitar / residual audio, edit note events, and export JSON or MIDI. The site uses **precomputed model outputs**; browser interactions are live. It does not upload audio or run the AI models in your browser.

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.cache/
+cache/
+models/
+*.ckpt
+*.pt
+*.safetensors
+output/
+.env
+.DS_Store

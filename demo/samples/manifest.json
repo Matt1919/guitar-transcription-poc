@@ -1,0 +1,109 @@
+{
+  "license": "CC-BY-4.0",
+  "samples": [
+    {
+      "id": "tes01_vocal",
+      "group": "tes01",
+      "split": "test",
+      "kind": "vocal",
+      "present": true,
+      "seconds": 10,
+      "guitar_recording": "04_BN3-119-G_solo",
+      "guitarist": "04",
+      "guitar_start": 10,
+      "vocal_singer": "female3",
+      "vocal_member": "FULL/female3/scales/straight/f3_scales_straight_a.wav",
+      "vocal_start": 0,
+      "background_track": "Track00017",
+      "background_start": 122,
+      "background_stems": [
+        "S00",
+        "S01",
+        "S02",
+        "S05",
+        "S07",
+        "S08",
+        "S10"
+      ],
+      "gain": 0.8678532070043998,
+      "guitar_included": true,
+      "display_name": "Guitar + vocals",
+      "derivatives": {
+        "mixture.wav": "01ec0df43b12ff02b51ea179f480a39f4a8d81e22f12256fce56d524e5372d96",
+        "guitar.wav": "53edbbf961c505e05f798fac1d81e3ec4fb4777a2cea30a5d1f0105edc90910c",
+        "residual.wav": "d4f9ca6292154f6e11cdbb0804a242c3b3f42d92ea9d9728eeafc18b43019688"
+      }
+    },
+    {
+      "id": "tes03_weak",
+      "group": "tes03",
+      "split": "test",
+      "kind": "weak",
+      "present": true,
+      "seconds": 10,
+      "guitar_recording": "04_BN3-119-G_comp",
+      "guitarist": "04",
+      "guitar_start": 4,
+      "vocal_singer": "female4",
+      "vocal_member": "FULL/female4/excerpts/straight/f4_caro_straight.wav",
+      "vocal_start": 0,
+      "background_track": "Track00019",
+      "background_start": 136,
+      "background_stems": [
+        "S00",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S06",
+        "S07",
+        "S08",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "gain": 3.295113479656426,
+      "guitar_included": true,
+      "display_name": "Weak guitar \u00b7 known miss",
+      "derivatives": {
+        "mixture.wav": "96172939b763807291205f3e9a51ad66d7dc3d097289d79ded8713663b201d50",
+        "guitar.wav": "93a8533a4742a4e403b5461d413079382b3105f6914ab12a71dcd67c6cfb4c86",
+        "residual.wav": "2ed6d02c7f55e261a26bc606e5fa3cd07bb22f72b5642c3f97853b22aeea98c6"
+      }
+    },
+    {
+      "id": "tes01_absent_vocal",
+      "group": "tes01",
+      "split": "test",
+      "kind": "absent_vocal",
+      "present": false,
+      "seconds": 10,
+      "guitar_recording": "04_BN3-119-G_solo",
+      "guitarist": "04",
+      "guitar_start": 10,
+      "vocal_singer": "female3",
+      "vocal_member": "FULL/female3/scales/straight/f3_scales_straight_a.wav",
+      "vocal_start": 0,
+      "background_track": "Track00017",
+      "background_start": 122,
+      "background_stems": [
+        "S00",
+        "S01",
+        "S02",
+        "S05",
+        "S07",
+        "S08",
+        "S10"
+      ],
+      "gain": 1.1521825950289035,
+      "guitar_included": false,
+      "display_name": "No guitar \u00b7 false-note check",
+      "derivatives": {
+        "mixture.wav": "848b9e94693d6321bf282e558687ee73c2218f5caeab945a45fd89e94ea9c6ea",
+        "guitar.wav": "f215cb203aa9aa94679fa5e8a02382cc363a81a18d2d07f1ae5f79acfcb15c19",
+        "residual.wav": "72b2ee774626dbc14ae2b096a5b88cd033d6c6a2711353c0997ac32092557aba"
+      }
+    }
+  ]
+}

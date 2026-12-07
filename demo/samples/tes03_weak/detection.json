@@ -1,0 +1,54 @@
+{
+  "mode": "filter",
+  "policy": {
+    "energy_db": -40,
+    "clap_margin": 0.02,
+    "version": 1,
+    "calibration_only": true,
+    "score_kind": "cosine margin, not probability",
+    "rule": "reject if energy_db < threshold OR clap_margin < threshold",
+    "calibration": {
+      "energy_db": -40,
+      "clap_margin": 0.02,
+      "positive_clips": 40,
+      "absent_clips": 16,
+      "retained_positive_clips": 40,
+      "rejected_absent_clips": 12,
+      "positive_recall": 1.0,
+      "absent_rejection_rate": 0.75,
+      "false_notes_before": 576,
+      "false_notes_after": 166,
+      "false_note_reduction": 0.7118055555555556,
+      "positive_f1_before": 0.5656054114928185,
+      "positive_f1_after": 0.5656054114928185,
+      "rejected_ids": [
+        "cal02_absent_vocal",
+        "cal02_absent_music",
+        "cal03_absent_vocal",
+        "cal03_absent_music",
+        "cal04_absent_vocal",
+        "cal04_absent_music",
+        "cal06_absent_vocal",
+        "cal06_absent_music",
+        "cal07_absent_vocal",
+        "cal07_absent_music",
+        "cal08_absent_vocal",
+        "cal08_absent_music"
+      ],
+      "feasible": true
+    },
+    "prompts_source": "engine.py"
+  },
+  "windows": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "energy_db": -7.7826806712036305,
+      "clap_margin": -0.0329345166683197,
+      "guitar_similarity": 0.23712387681007385,
+      "other_similarity": 0.27005839347839355,
+      "top_other": "The sound of a person singing.",
+      "reject": true
+    }
+  ]
+}

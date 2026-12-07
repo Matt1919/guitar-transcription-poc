@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guitar-transcription-poc"
+version = "0.1.0"
+description = "Guitar extraction, conservative filtering, editable notes and MIDI — a research proof of concept"
+requires-python = ">=3.11,<3.12"
+license = "MIT"
+authors = [{name = "Andy Wang"}]
+readme = "README.md"
+dependencies = ["numpy>=1.26,<2", "soundfile>=0.12,<0.15", "scipy>=1.11,<2", "pretty-midi>=0.2.10,<0.3"]
+
+[project.scripts]
+guitar-poc = "guitar_poc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+guitar_poc = ["*.json", "*.sha256", "*.html", "*.js", "vendor/LICENSE*", "vendor/open_clip/*.gz", "vendor/open_clip/model_configs/*.json"]
